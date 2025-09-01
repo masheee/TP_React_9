@@ -13,10 +13,9 @@ const CardCita = ({ citas, eliminarCita }) => {
       <div className="card-body bg-info-subtle d-flex flex-wrap justify-content-center">
         {citas.map((cita) => (
           <div key={cita.id} className="card my-3 mx-2" style={{ minWidth: '300px', maxWidth: '300px' }}>
-            {/* Card Header para la imagen y nombres */}
             <div className="card-header d-flex align-items-center">
               <img
-                src="https://svgsilh.com/png-512/1084899.png" // URL de la huella de perro
+                src="https://svgsilh.com/png-512/1084899.png"
                 alt="perro avatar"
                 className="img-fluid rounded-5 me-3"
                 style={{ width: '50px', height: '50px', objectFit: 'cover' }}
@@ -31,8 +30,6 @@ const CardCita = ({ citas, eliminarCita }) => {
               <p className="card-text mb-1"><strong>Hora:</strong> {cita.hora}</p>
               <p className="card-text mb-1"><strong>Síntomas:</strong> {cita.sintomas}</p>
             </div>
-
-            {/* Card Footer para el botón de borrar */}
             <div className="card-footer">
               <button
                 className="btn btn-danger btn-sm"
